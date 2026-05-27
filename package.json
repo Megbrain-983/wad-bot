@@ -1,0 +1,14 @@
+{
+  "name": "whatsapp-anti-delete-bot",
+  "version": "1.0.0",
+  "description": "Background Node.js bot that saves WhatsApp messages and logs deleted ones",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "logs": "node view-logs.js"
+  },
+  "dependencies": {
+    "whatsapp-web.js": "^1.23.0",
+    "qrcode-terminal": "^0.12.0"
+  }
+}
